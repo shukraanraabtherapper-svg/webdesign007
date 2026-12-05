@@ -267,7 +267,7 @@ footer {
 
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
-
+Continue building WEB DESIGN 007 – VERSION 4. Review my existing index.html code first. Improve the website into a professional, modern website for my web design business. Keep my existing work, fix any problems, make it mobile-friendly, and do not delete existing sections without a good reason. Tell me what changes you make.Continue building WEB DESIGN 007 – VERSION 4. Review my existing index.html code first. Improve the website into a professional, modern website for my web design business. Keep my existing work, fix any problems, make it mobile-friendly, and do not delete existing sections without a good reason. Tell me what changes you make.Continue building WEB DESIGN 007 – VERSION 4. Review my existing index.html code first. Improve the website into a professional, modern website for my web design business. Keep my existing work, fix any problems, make it mobile-friendly, and do not delete existing sections without a good reason. Tell me what changes you make.9
 document.getElementById("contactForm").addEventListener("submit",function(event) {
   event.preventDefault();
   alert("Thank you for your interest! The contact form needs a backend connection before inquiries can be delivered.");
