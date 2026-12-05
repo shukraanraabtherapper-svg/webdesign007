@@ -1,1 +1,278 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<title>Web Design 007 | Websites That Work</title>
+<meta name="description" content="Web Design 007 creates modern, professional websites for businesses and entrepreneurs.">
+<style>
+:root {
+  --bg:#080d1b;
+  --panel:#111a2e;
+  --blue:#3978ff;
+  --cyan:#32d5ef;
+  --white:#f5f7ff;
+  --muted:#aab5cc;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.container {width:min(1120px,90%);margin:auto}
+header {
+  position:sticky;top:0;z-index:10;
+  background:#080d1bf2;
+  border-bottom:1px solid #26324b;
+}
+nav {
+  min-height:75px;display:flex;
+  align-items:center;justify-content:space-between;
+  gap:20px;
+}
+.logo {font-size:23px;font-weight:900;letter-spacing:1px}
+.logo span {color:var(--cyan)}
+.navlinks {display:flex;gap:25px;align-items:center}
+.navlinks a:hover {color:var(--cyan)}
+.btn {
+  display:inline-block;padding:13px 23px;
+  border-radius:9px;background:var(--blue);
+  color:white;font-weight:bold;
+  border:0;cursor:pointer;
+}
+.btn:hover {background:#245edc}
+.outline {background:transparent;border:1px solid var(--cyan)}
+.hero {
+  padding:105px 0 90px;
+  background:radial-gradient(ellipse at 75% 20%,#18376b 0%,transparent 55%);
+}
+.hero-content {max-width:750px}
+.tag {color:var(--cyan);font-weight:bold;letter-spacing:3px}
+h1 {font-size:clamp(42px,7vw,76px);line-height:1.08;margin:20px 0}
+h1 span {color:var(--cyan)}
+.hero p {font-size:19px;color:var(--muted);max-width:650px;margin-bottom:30px}
+.actions {display:flex;gap:14px;flex-wrap:wrap}
+section {padding:85px 0}
+.section-heading {text-align:center;margin-bottom:45px}
+.section-heading h2 {font-size:36px;margin-bottom:10px}
+.section-heading p {color:var(--muted)}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card {
+  background:var(--panel);border:1px solid #263550;
+  border-radius:15px;padding:27px;
+}
+.card h3 {font-size:21px;margin:12px 0}
+.card p,.card li {color:var(--muted)}
+.card ul {padding-left:20px;margin:16px 0}
+.symbol {font-size:32px}
+.price {font-size:32px;color:var(--cyan);font-weight:bold;margin:15px 0}
+.featured {border-color:var(--cyan);transform:translateY(-8px)}
+.about {background:#0d1527}
+.about-content {max-width:780px;margin:auto;text-align:center}
+.about-content p {color:var(--muted);font-size:18px;margin-top:15px}
+.contact-grid {display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-info p {color:var(--muted);margin:15px 0}
+form {display:grid;gap:14px}
+input,textarea,select {
+  width:100%;padding:15px;border-radius:8px;
+  background:#111a2e;color:white;
+  border:1px solid #34425e;font:inherit;
+}
+textarea {min-height:130px;resize:vertical}
+footer {
+  padding:30px 0;text-align:center;
+  border-top:1px solid #26324b;color:var(--muted);
+}
+@media(max-width:750px) {
+  .navlinks {gap:12px;font-size:13px}
+  .navlinks .nav-cta {display:none}
+  .grid {grid-template-columns:1fr}
+  .featured {transform:none}
+  .contact-grid {grid-template-columns:1fr}
+  .hero {padding:75px 0}
+}
+@media(max-width:420px) {
+  .logo {font-size:18px}
+  .navlinks {gap:9px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#">WEB DESIGN <span>007</span></a>
+<div class="navlinks">
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#about">About</a>
+<a class="btn nav-cta" href="#contact">Get Started</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="container hero-content">
+<div class="tag">WELCOME TO WEB DESIGN 007</div>
+<h1>Your Business.<br><span>Your Website.</span><br>Your Future.</h1>
+<p>We build modern, professional websites that help businesses, entrepreneurs and brands stand out online and grow their opportunities.</p>
+<div class="actions">
+<a class="btn" href="#contact">Start Your Website</a>
+<a class="btn outline" href="#services">Explore Services</a>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<div class="section-heading">
+<h2>What We Do</h2>
+<p>Digital solutions built around your business.</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">🌐</div>
+<h3>Business Websites</h3>
+<p>Professional websites that introduce your business and help customers find you online.</p>
+</div>
+<div class="card">
+<div class="symbol">🛒</div>
+<h3>Online Stores</h3>
+<p>Showcase products and prepare your business for online sales and payments.</p>
+</div>
+<div class="card">
+<div class="symbol">📱</div>
+<h3>Mobile-Friendly Design</h3>
+<p>Responsive websites designed to look great on phones, tablets and computers.</p>
+</div>
+<div class="card">
+<div class="symbol">🎨</div>
+<h3>Branding & Design</h3>
+<p>Give your business a professional digital identity and consistent appearance.</p>
+</div>
+<div class="card">
+<div class="symbol">⚡</div>
+<h3>Website Updates</h3>
+<p>Improve existing websites with updated layouts, content and features.</p>
+</div>
+<div class="card">
+<div class="symbol">🔧</div>
+<h3>Website Setup</h3>
+<p>Hosting, deployment and technical setup to help get your website online.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pricing" class="about">
+<div class="container">
+<div class="section-heading">
+<h2>Website Packages</h2>
+<p>Starting package concepts. Final quotes depend on project requirements.</p>
+</div>
+<div class="grid">
+<div class="card">
+<h3>Starter Website</h3>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Professional homepage</li>
+<li>Mobile-friendly layout</li>
+<li>Contact information</li>
+<li>Basic website setup</li>
+</ul>
+<a href="#contact" class="btn">Request Quote</a>
+</div>
+<div class="card featured">
+<h3>Business Website</h3>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Multiple website pages</li>
+<li>Custom business design</li>
+<li>Services and pricing sections</li>
+<li>Contact form setup</li>
+</ul>
+<a href="#contact" class="btn">Request Quote</a>
+</div>
+<div class="card">
+<h3>Premium Website</h3>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Advanced custom design</li>
+<li>Online store preparation</li>
+<li>Payment integration planning</li>
+<li>Advanced features</li>
+</ul>
+<a href="#contact" class="btn">Request Quote</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about-content">
+<div class="tag">OUR MISSION</div>
+<h2>Building Digital Opportunities</h2>
+<p>Web Design 007 is focused on helping entrepreneurs, small businesses and growing brands establish a professional presence online.</p>
+<p>Our goal is to make modern website solutions accessible while building long-term relationships with our customers.</p>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="section-heading">
+<h2>Let's Build Something Great</h2>
+<p>Tell us about your website project.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Start Your Project Today</h3>
+<p>Have a business idea, existing website or new project? Send us the details and let's discuss what you need.</p>
+<p>📩 Website inquiries welcome.</p>
+<p>🌎 Serving businesses and entrepreneurs.</p>
+</div>
+<form id="contactForm">
+<input name="name" placeholder="Your Name" required>
+<input name="email" type="email" placeholder="Your Email" required>
+<select name="service" required>
+<option value="">Choose a Service</option>
+<option>Business Website</option>
+<option>Online Store</option>
+<option>Website Redesign</option>
+<option>Website Maintenance</option>
+<option>Other Project</option>
+</select>
+<textarea name="message" placeholder="Tell us about your project" required></textarea>
+<button class="btn" type="submit">Send Project Inquiry</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<p>© <span id="year"></span> Web Design 007. All Rights Reserved.</p>
+<p>Building websites. Creating opportunities.</p>
+</div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("contactForm").addEventListener("submit",function(event) {
+  event.preventDefault();
+  alert("Thank you for your interest! The contact form needs a backend connection before inquiries can be delivered.");
+});
+</script>
+</body>
+</html>
+. 
