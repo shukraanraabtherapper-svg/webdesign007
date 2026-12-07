@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WEB DESIGN 007 | Professional Websites</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #0b1120;
+  color: white;
+  line-height: 1.6;
+}
+header {
+  background: #111c32;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #38bdf8;
+  font-size: 25px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+}
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg,#111c32,#123c63);
+}
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 18px;
+}
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #dbeafe;
+}
+.btn {
+  display: inline-block;
+  background: #38bdf8;
+  color: #07111f;
+  padding: 13px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  padding: 65px 8%;
+  text-align: center;
+}
+section h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #38bdf8;
+}
+.services, .prices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+.card {
+  background: #17243a;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #263b58;
+}
+.card h3 {
+  margin-bottom: 12px;
+  color: #7dd3fc;
+}
+.card p {
+  color: #d1d5db;
+}
+#about p {
+  max-width: 700px;
+  margin: auto;
+  color: #d1d5db;
+}
+form {
+  max-width: 500px;
+  margin: auto;
+}
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0;
+  border: 1px solid #40516b;
+  border-radius: 7px;
+  background: #17243a;
+  color: white;
+  font-size: 16px;
+}
+textarea {
+  min-height: 120px;
+}
+button {
+  background: #38bdf8;
+  color: #07111f;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+footer {
+  background: #111c32;
+  text-align: center;
+  padding: 25px;
+  color: #cbd5e1;
+}
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+  nav a {
+    margin: 5px;
+    display: inline-block;
+  }
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">WEB DESIGN 007</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Build Your Business Online</h1>
+  <p>WEB DESIGN 007 creates professional, modern websites to help businesses grow, reach customers, and build their online presence.</p>
+  <a class="btn" href="#contact">Get Started</a>
+</div>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Business Websites</h3>
+      <p>Professional websites designed for your business.</p>
+    </div>
+    <div class="card">
+      <h3>Mobile-Friendly Design</h3>
+      <p>Websites that look great on phones, tablets, and computers.</p>
+    </div>
+    <div class="card">
+      <h3>Website Redesign</h3>
+      <p>Give your existing website a fresh, modern appearance.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Website Packages</h2>
+  <div class="prices">
+    <div class="card">
+      <h3>Starter Website</h3>
+      <p>For individuals and small businesses.</p>
+      <p>Contact us for pricing.</p>
+    </div>
+    <div class="card">
+      <h3>Business Website</h3>
+      <p>For businesses ready to grow online.</p>
+      <p>Contact us for pricing.</p>
+    </div>
+    <div class="card">
+      <h3>Custom Website</h3>
+      <p>Custom solutions built around your needs.</p>
+      <p>Contact us for pricing.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About WEB DESIGN 007</h2>
+  <p>Our mission is to help individuals and businesses establish a strong online presence through professional website design, creativity, and technology. We are building something bigger, one website at a time.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Interested in building a website? Send us a message.</p>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Tell us about your project" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 WEB DESIGN 007. All Rights Reserved.</p>
+  <p>Building Your Future Online.</p>
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  alert("Thank you for contacting WEB DESIGN 007! Our contact system still needs to be connected.");
+  this.reset();
+});
+</script>
+
+</body>
+</html>
