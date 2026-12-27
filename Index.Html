@@ -1,4 +1,4 @@
-
+. my
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -205,11 +205,31 @@ after the change two add the code here so your website gets updated so you can s
   <h2>Contact Us</h2>
   <p>Interested in building a website? Send us a message.</p>
   <form id="contactForm">
-    <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
-    <textarea placeholder="Tell us about your project" required></textarea>
-    <button type="submit">Send Message</button>
-  </form>
+  <input
+    type="text"
+    name="name"
+    placeholder="Your Name"
+    required
+  >
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Your Email"
+    required
+  >
+
+  <textarea
+    name="message"
+    placeholder="Tell us about your project"
+    required
+  ></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+    
+    
+  
 </section>
 
 <footer>
